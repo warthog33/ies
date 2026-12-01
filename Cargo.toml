@@ -40,8 +40,10 @@ oid = ["kems/oid"]
 
 
 [dependencies]
-kdfs = { path = "../kdfs" }
-kems = { path = "../kems" }
+#kdfs = { path = "../kdfs" }
+kdfs = { git = "https://github.com/warthog33/kdfs.git/" }
+#kems = { path = "../kems" }
+kems = { git = "https://github.com/warthog33/kems.git/" }
 
 crypto-common = { version = "0.2.0"}
 aead = { version="0.6.1", features = ["alloc"]}
